@@ -1,0 +1,16 @@
+{
+  "readings": [
+    {
+      "speed_kms": 380,
+      "density_pcm3": 6.0,
+      "bz_nt": 2,
+      "kp": 2
+    },
+    {
+      "speed_kms": 620,
+      "density_pcm3": 8.5,
+      "bz_nt": -12,
+      "kp": 6
+    }
+  ]
+}
