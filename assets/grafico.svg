@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420">
+<rect width="900" height="420" fill="#0a0a0f"/>
+<text x="40" y="44" fill="#f4f4f5" font-family="sans-serif" font-size="24">Solar Wind Monitor — demo speed (km/s) and Kp</text>
+<rect x="90" y="190.4" width="90" height="159.6" rx="10" fill="#fde047" opacity="0.9"/>
+<text x="90" y="378" fill="#d4d4d8" font-family="sans-serif" font-size="16">reading 1</text>
+<text x="90" y="178.4" fill="#fef9c3" font-family="sans-serif" font-size="16">380 km/s · Kp 2</text>
+<rect x="280" y="161.0" width="90" height="189.0" rx="10" fill="#fde047" opacity="0.9"/>
+<text x="280" y="378" fill="#d4d4d8" font-family="sans-serif" font-size="16">reading 2</text>
+<text x="280" y="149.0" fill="#fef9c3" font-family="sans-serif" font-size="16">450 km/s · Kp 4</text>
+<rect x="470" y="89.6" width="90" height="260.4" rx="10" fill="#fde047" opacity="0.9"/>
+<text x="470" y="378" fill="#d4d4d8" font-family="sans-serif" font-size="16">reading 3</text>
+<text x="470" y="77.6" fill="#fef9c3" font-family="sans-serif" font-size="16">620 km/s · Kp 6</text>
+<rect x="660" y="114.8" width="90" height="235.2" rx="10" fill="#fde047" opacity="0.9"/>
+<text x="660" y="378" fill="#d4d4d8" font-family="sans-serif" font-size="16">reading 4</text>
+<text x="660" y="102.8" fill="#fef9c3" font-family="sans-serif" font-size="16">560 km/s · Kp 5</text>
+</svg>
